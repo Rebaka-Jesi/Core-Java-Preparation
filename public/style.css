@@ -1,0 +1,126 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap");
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #ffffff;
+  color: #333333;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.header {
+  background-color: #1a1a1a; /* A solid, dark charcoal */
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.bg-pure-black {
+  background-color: #000000;
+}
+
+.bg-pure-white {
+  background-color: #ffffff;
+}
+
+.text-black {
+  color: #000000;
+}
+
+/* Updated hero section to remove unwanted gap */
+.hero {
+  background-color: #f9fafb; /* A subtle, off-white background */
+  padding-top: 6rem;
+  padding-bottom: 12rem;
+  color: #000000;
+}
+
+/* Updated Button Styles */
+.btn-login {
+  background-color: transparent;
+  border: 2px solid white;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.btn-login:hover {
+  background-color: white;
+  color: #1a1a1a;
+  transform: scale(1.05);
+}
+
+.btn-signup {
+  background-color: white;
+  border: 2px solid white;
+  color: #1a1a1a;
+  transition: all 0.3s ease;
+}
+
+.btn-signup:hover {
+  background-color: #f0f0f0;
+  transform: scale(1.05);
+}
+
+.btn-black {
+  background-color: #1a1a1a;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.btn-black:hover {
+  background-color: #333333;
+  transform: scale(1.05);
+}
+
+.card {
+  background-color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.progress-bar {
+  height: 100%;
+  transition: width 0.5s ease-in-out;
+  border-radius: 9999px;
+  background-color: #4ade80;
+}
+
+.modal-overlay {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.nav-link {
+  transition: color 0.3s ease;
+  cursor: pointer;
+  position: relative;
+}
+
+.nav-link:hover {
+  color: #d1d5db;
+}
+
+.nav-link.active {
+  color: #fff;
+  font-weight: 700;
+}
+
+.nav-link.active::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -8px;
+  transform: translateX(-50%);
+  width: 70%;
+  height: 3px;
+  background-color: #fff;
+  border-radius: 2px;
+}
